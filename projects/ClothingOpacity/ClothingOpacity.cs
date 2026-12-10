@@ -23,10 +23,10 @@ using UnityEngine.UI;
 namespace MODDEV.ClothingOpacity
 {
 #if KCES2
-    [BepInPlugin(PluginId, PluginName, "0.9.11")]
+    [BepInPlugin(PluginId, PluginName, "0.9.12")]
     [BepInProcess("CR EditSystem.exe")]
 #else
-    [BepInPlugin(PluginId, PluginName, "0.9.11")]
+    [BepInPlugin(PluginId, PluginName, "0.9.12")]
     [BepInProcess("CRC 3D 3.exe")]
 #endif
     public sealed class ClothingOpacity : BaseUnityPlugin

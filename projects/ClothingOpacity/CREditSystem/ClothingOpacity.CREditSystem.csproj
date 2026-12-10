@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <MODDEVTarget>CREditSystem</MODDEVTarget>
-    <AssemblyName>MODDEV.ClothingOpacity.CREditSystem</AssemblyName>
+    <AssemblyName>sukesuke.KCES2</AssemblyName>
     <DefineConstants>$(DefineConstants);KCES2</DefineConstants>
   </PropertyGroup>
   <Import Project="../ClothingOpacity.props" />

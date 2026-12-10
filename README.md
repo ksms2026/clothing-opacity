@@ -4,14 +4,14 @@ A BepInEx 5 plugin by **ksms** for adjusting clothing opacity in CR EditSystem (
 
 ## Install
 
-Download the [v0.9.11 ZIP](https://github.com/ksms2026/sukesuke-mod/releases/download/v0.9.11/sukesuke-Mod-v0.9.11.zip) and extract it. With BepInEx 5 already set up, copy the matching DLL into the game's `BepInEx/plugins` folder.
+Download the [v0.9.12 ZIP](https://github.com/ksms2026/sukesuke-mod/releases/download/v0.9.12/sukesuke-Mod-v0.9.12.zip) and extract it. With BepInEx 5 already set up, copy the matching DLL into the game's `BepInEx/plugins` folder.
 
 | Game | Plugin |
 | --- | --- |
-| CR EditSystem (KCES2) | `MODDEV.ClothingOpacity.CREditSystem.dll` |
-| CRC3D3 | `MODDEV.ClothingOpacity.CRC3D3.dll` |
+| CR EditSystem (KCES2) | `sukesuke.KCES2.dll` |
+| CRC3D3 | `sukesuke.CRC3D3.dll` |
 
-When updating from Clothing Opacity, replace the existing DLL. The DLL names, settings, and preset values carry over. Install both plugins to carry settings from KCES2 to CRC3D3.
+When updating from v0.9.11 or earlier, remove the previous `MODDEV.ClothingOpacity.CREditSystem.dll` or `MODDEV.ClothingOpacity.CRC3D3.dll` from each game's plugins folder before copying in the new DLL. Settings and preset values carry over. Install both plugins to carry settings from KCES2 to CRC3D3.
 
 ## Controls
 
