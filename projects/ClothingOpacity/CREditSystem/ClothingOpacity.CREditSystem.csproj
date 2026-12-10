@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <MODDEVTarget>CREditSystem</MODDEVTarget>
+    <AssemblyName>MODDEV.ClothingOpacity.CREditSystem</AssemblyName>
+    <DefineConstants>$(DefineConstants);KCES2</DefineConstants>
+  </PropertyGroup>
+  <Import Project="../ClothingOpacity.props" />
+  <ItemGroup>
+    <Compile Include="../../Shared/DraggablePanel.cs" Link="DraggablePanel.cs" />
+    <Compile Include="../../Shared/SliderDragInput.cs" Link="SliderDragInput.cs" />
+    <Reference Include="UnityEngine.UI" HintPath="$(SnapshotRoot)/Managed/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="UnityEngine.UIModule" HintPath="$(SnapshotRoot)/Managed/UnityEngine.UIModule.dll" Private="false" />
+    <Reference Include="UnityEngine.TextRenderingModule" HintPath="$(SnapshotRoot)/Managed/UnityEngine.TextRenderingModule.dll" Private="false" />
+    <Reference Include="UnityEngine.InputLegacyModule" HintPath="$(SnapshotRoot)/Managed/UnityEngine.InputLegacyModule.dll" Private="false" />
+  </ItemGroup>
+</Project>

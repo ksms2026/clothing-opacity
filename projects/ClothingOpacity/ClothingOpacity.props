@@ -1,0 +1,16 @@
+<Project>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)ClothingOpacity.cs" Link="ClothingOpacity.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)RegionOpacityTextures.cs" Link="RegionOpacityTextures.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)OpacityRegionProfiles.cs" Link="OpacityRegionProfiles.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)RegionMeshVisibility.cs" Link="RegionMeshVisibility.cs" />
+    <Reference Include="0Harmony" HintPath="$(SnapshotRoot)/core/0Harmony.dll" Private="false" />
+    <Reference Include="System" HintPath="$(SnapshotRoot)/Managed/System.dll" Private="false" />
+    <Reference Include="System.Core" HintPath="$(SnapshotRoot)/Managed/System.Core.dll" Private="false" />
+    <Reference Include="MessagePack.Annotations" HintPath="$(SnapshotRoot)/Managed/MessagePack.Annotations.dll" Private="false" />
+    <Reference Include="WfSystem.Serialization" HintPath="$(SnapshotRoot)/Managed/WfSystem.Serialization.dll" Private="false" />
+    <Reference Include="WfSystem.FileSystem" HintPath="$(SnapshotRoot)/Managed/WfSystem.FileSystem.dll" Private="false" />
+    <Reference Include="Unity.ResourceManager" HintPath="$(SnapshotRoot)/Managed/Unity.ResourceManager.dll" Private="false" />
+    <Reference Include="I2.Localization" HintPath="$(SnapshotRoot)/Managed/I2.Localization.dll" Private="false" />
+  </ItemGroup>
+</Project>
