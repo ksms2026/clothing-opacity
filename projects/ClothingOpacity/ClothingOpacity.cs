@@ -23,16 +23,16 @@ using UnityEngine.UI;
 namespace MODDEV.ClothingOpacity
 {
 #if KCES2
-    [BepInPlugin(PluginId, PluginName, "0.9.10")]
+    [BepInPlugin(PluginId, PluginName, "0.9.11")]
     [BepInProcess("CR EditSystem.exe")]
 #else
-    [BepInPlugin(PluginId, PluginName, "0.9.10")]
+    [BepInPlugin(PluginId, PluginName, "0.9.11")]
     [BepInProcess("CRC 3D 3.exe")]
 #endif
     public sealed class ClothingOpacity : BaseUnityPlugin
     {
         private const string PluginId = "moddev.clothingopacity";
-        private const string PluginName = "MODDEV Clothing Opacity";
+        private const string PluginName = "sukesuke Mod";
         private const string SaveTag = PluginId + ".percent";
         private const string BaseColor = "_BaseColor";
         private const string GameColor = "_Color";
@@ -1272,7 +1272,7 @@ namespace MODDEV.ClothingOpacity
 
         private void CreatePanel(SceneKCES2EditManager scene)
         {
-            panel = new GameObject("MODDEV Clothing Opacity", typeof(RectTransform), typeof(Canvas), typeof(GraphicRaycaster));
+            panel = new GameObject(PluginName, typeof(RectTransform), typeof(Canvas), typeof(GraphicRaycaster));
             SceneManager.MoveGameObjectToScene(panel, scene.gameObject.scene);
             var canvas = panel.GetComponent<Canvas>();
             canvas.renderMode = RenderMode.ScreenSpaceOverlay;
